@@ -1,0 +1,74 @@
+﻿id,section,word,kana,romaji,english
+S01-001,What You Are Asked to Do,求めよ,もとめよ,motomeyo,find
+S01-003,What You Are Asked to Do,答えよ,こたえよ,kotaeyo,answer
+S01-006,What You Are Asked to Do,解答せよ,かいとうせよ,kaitō seyo,answer the question
+S01-007,What You Are Asked to Do,示せ,しめせ,shimese,show
+S01-010,What You Are Asked to Do,証明せよ,しょうめいせよ,shōmei seyo,prove
+S01-011,What You Are Asked to Do,表せ,あらわせ,arawase,express
+S01-014,What You Are Asked to Do,表されるか,あらわされるか,arawasareru ka,is it expressed?
+S01-015,What You Are Asked to Do,説明せよ,せつめいせよ,setsumei seyo,explain
+S01-017,What You Are Asked to Do,述べよ,のべよ,nobeyo,state
+S01-019,What You Are Asked to Do,記述せよ,きじゅつせよ,kijutsu seyo,describe in writing
+S01-020,What You Are Asked to Do,挙げよ,あげよ,ageyo,give (examples)
+S01-021,What You Are Asked to Do,書け,かけ,kake,write
+S01-024,What You Are Asked to Do,記しなさい,しるしなさい,shirushinasai,write down
+S01-026,What You Are Asked to Do,記入せよ,きにゅうせよ,kinyū seyo,enter
+S01-028,What You Are Asked to Do,入れよ,いれよ,ireyo,insert
+S01-030,What You Are Asked to Do,埋めよ,うめよ,umeyo,fill in
+S01-032,What You Are Asked to Do,選べ,えらべ,erabe,choose
+S01-034,What You Are Asked to Do,選択せよ,せんたくせよ,sentaku seyo,select
+S01-036,What You Are Asked to Do,並べよ,ならべよ,narabeyo,arrange in order
+S01-037,What You Are Asked to Do,完成させよ,かんせいさせよ,kansei saseyo,complete
+S01-039,What You Are Asked to Do,図示せよ,ずしせよ,zushi seyo,show in a diagram
+S01-041,What You Are Asked to Do,描け,かけ,kake,draw
+S01-043,What You Are Asked to Do,用いよ,もちいよ,mochiiyo,use
+S01-046,What You Are Asked to Do,計算せよ,けいさんせよ,keisan seyo,calculate
+S01-048,What You Are Asked to Do,四捨五入せよ,ししゃごにゅうせよ,shishagonyū seyo,round off
+S01-050,What You Are Asked to Do,解け,とけ,toke,solve
+S01-053,What You Are Asked to Do,いくらか,いくらか,ikura ka,how much?
+S01-054,What You Are Asked to Do,何倍か,なんばいか,nanbai ka,how many times as much?
+S01-055,What You Are Asked to Do,何倍になるか,なんばいになるか,nanbai ni naru ka,by what factor does it change?
+S01-057,What You Are Asked to Do,何個か,なんこか,nanko ka,how many?
+S01-058,What You Are Asked to Do,何か,なにか,nani ka,what is it?
+S01-059,What You Are Asked to Do,何というか,なんというか,nan to iu ka,what is it called?
+S01-060,What You Are Asked to Do,どれか,どれか,dore ka,which one?
+S01-101,What You Are Asked to Do,選びなさい,えらびなさい,erabinasai,choose (-nasai command)
+S01-102,What You Are Asked to Do,答えなさい,こたえなさい,kotaenasai,answer (-nasai command)
+S01-103,What You Are Asked to Do,の中から,のなかから,no naka kara,from among; from the list
+S01-104,What You Are Asked to Do,のうち,のうち,no uchi,of; among
+S01-105,What You Are Asked to Do,最も適当なもの,もっともてきとうなもの,mottomo tekitō na mono,the most appropriate one; the best answer
+S01-106,What You Are Asked to Do,正しいもの,ただしいもの,tadashii mono,the correct one
+S01-107,What You Are Asked to Do,誤っているもの,あやまっているもの,ayamatte iru mono,the incorrect one
+S01-108,What You Are Asked to Do,ないもの,ないもの,nai mono,the one that does not
+S01-109,What You Are Asked to Do,正しい組み合わせ,ただしいくみあわせ,tadashii kumiawase,the correct combination of answers
+S01-110,What You Are Asked to Do,大小関係,だいしょうかんけい,daishō kankei,order of size; how values compare
+S01-111,What You Are Asked to Do,どうなるか,どうなるか,dō naru ka,what happens?; how does it change?
+S01-112,What You Are Asked to Do,いくつか,いくつか,ikutsu ka,how many? (a count)
+S01-113,What You Are Asked to Do,図のように,ずのように,zu no yō ni,as shown in the figure
+S01-114,What You Are Asked to Do,求めよう,もとめよう,motomeyō,let us find
+S01-115,What You Are Asked to Do,してください,してください,shite kudasai,please do
+S01-035,What You Are Asked to Do,囲みなさい,かこみなさい,kakominasai,enclose
+S01-049,What You Are Asked to Do,無視せよ,むしせよ,mushi seyo,neglect
+S01-051,What You Are Asked to Do,定めよ,さだめよ,sadameyo,determine
+S01-052,What You Are Asked to Do,調べよ,しらべよ,shirabeyo,investigate
+S01-056,What You Are Asked to Do,何通りあるか,なんとおりあるか,nantōri aru ka,how many ways are there?
+S04-022,Mathematics I,解,かい,kai,"solution, root"
+S04-033,Mathematics I,係数,けいすう,keisū,coefficient
+S04-078,Mathematics I,確率,かくりつ,kakuritsu,probability
+S04-096,Mathematics I,直線,ちょくせん,chokusen,straight line
+S04-118,Mathematics I,面積,めんせき,menseki,area
+S06-009,Mechanics,時刻,じこく,jikoku,time; instant
+S06-012,Mechanics,静止,せいし,seishi,rest; being stationary
+S06-017,Mechanics,垂直,すいちょく,suichoku,perpendicular; vertical
+S06-028,Mechanics,力,ちから,chikara,force
+S06-048,Mechanics,エネルギー,エネルギー,enerugī,energy
+S07-008,Electricity and Magnetism,回路,かいろ,kairo,circuit
+S07-014,Electricity and Magnetism,電池,でんち,denchi,cell; battery
+S07-020,Electricity and Magnetism,両端,りょうたん,ryōtan,both ends; across (a component)
+S07-034,Electricity and Magnetism,電子,でんし,denshi,electron
+S07-048,Electricity and Magnetism,コンデンサー,コンデンサー,kondensā,capacitor
+S10-012,Chemistry,化学反応式,かがくはんのうしき,kagakuhannōshiki,chemical equation
+S10-021,Chemistry,分子式,ぶんししき,bunshishiki,molecular formula
+S10-042,Chemistry,モル濃度,モルのうど,morunōdo,molarity (molar concentration)
+S10-050,Chemistry,測定,そくてい,sokutei,measurement
+S10-116,Chemistry,酸,さん,san,acid
